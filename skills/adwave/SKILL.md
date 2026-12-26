@@ -1,16 +1,18 @@
 ---
 name: adwave
-description: Plans, launches and manages paid ad campaigns for a business with Adwave. Adwave makes the ads from the business's website and runs them on streaming TV, Meta (Facebook and Instagram), Google Search, YouTube, Reddit and the open web from one prepaid daily budget, for businesses in the US and Canada. Use when the user wants to advertise or market a business, run ads or an ad campaign, choose an ad budget or channels, check how their ads are performing, or set up conversion tracking.
+description: Plans, launches and manages paid ad campaigns for a business with Adwave, on Google Search, Facebook, Instagram, YouTube, Reddit, streaming TV and the open web, from one place and one prepaid daily budget, for businesses in the US and Canada. Use when the user wants to advertise or market a business, run ads or an ad campaign, choose an ad budget or channels, check how their ads are performing, or set up conversion tracking.
 license: MIT
 compatibility: Needs network access and either the Adwave MCP server (https://waverunner.adwave.com/api/mcp, sign in with OAuth) or an Adwave API key.
 ---
 
 # Adwave
 
-Adwave is self-serve advertising. Give it a website (or a short description of
-the business) and it builds a profile and buyer profiles, makes the ads, buys the
-media across channels, and keeps optimizing. The person pays from a prepaid
-wallet with a daily budget and no contract. Campaigns run in the US and Canada.
+Adwave is self-serve advertising across channels: Google Search, Facebook,
+Instagram, YouTube, Reddit, streaming TV and the open web, from one prepaid daily
+budget. It plans the campaign, buys the media and keeps moving money toward what
+works. It learns the business from its website (or a short description), and can
+make the ads when the business has none. The person pays from a prepaid wallet with
+no contract. Campaigns run in the US and Canada.
 
 ## When this applies
 
@@ -34,7 +36,7 @@ for their app:
   in (or create an account) in the browser window it opens. No key needed.
   ChatGPT lets custom servers launch and change campaigns only on Business and
   Enterprise workspaces; other plans may only read the account.
-- Claude Code: `claude mcp add --transport http adwave https://waverunner.adwave.com/api/mcp`
+- Claude Code: `claude mcp add --scope user --transport http adwave https://waverunner.adwave.com/api/mcp`
 - Codex: `codex mcp add adwave --url https://waverunner.adwave.com/api/mcp`
 - Apps that only take a header: create a key in Adwave (account menu, API &
   agents) and send `Authorization: Bearer <key>`.

@@ -6,14 +6,14 @@
   },
   "metadata": {
     "description": "Adwave plugins for Claude Code: run and manage ad campaigns from your terminal.",
-    "version": "1.1.0"
+    "version": "1.1.1"
   },
   "plugins": [
     {
       "name": "adwave",
       "source": "./",
-      "description": "Make ads from a website and run them on streaming TV, Meta, Google Search, YouTube and Reddit from one prepaid daily budget. Launch, manage and report on campaigns from your AI assistant.",
-      "version": "1.1.0",
+      "description": "Advertise on Google, Facebook, Instagram, YouTube, Reddit, streaming TV and more from one place and one prepaid daily budget. Launch, manage and report on campaigns from your AI assistant.",
+      "version": "1.1.1",
       "author": {
         "name": "Adwave",
         "email": "support@adwave.com"

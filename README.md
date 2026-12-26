@@ -1,10 +1,10 @@
 # Adwave for AI assistants
 
-Run paid advertising for a business from the AI assistant you already use. Adwave
-makes the ads from the business's website and runs them on streaming TV, Meta
-(Facebook and Instagram), Google Search, YouTube, Reddit and the open web from one
-prepaid daily budget, then reports spend, visits, conversions and return on ad
-spend. Campaigns run in the US and Canada.
+Advertise a business on Google, Facebook, Instagram, YouTube, Reddit, streaming TV
+and the open web from one place and one prepaid daily budget, using the AI assistant
+you already have. Adwave plans the campaign, buys the media, moves money toward what
+works, and reports spend, visits, conversions and return on ad spend by channel. If
+the business has no ads yet, Adwave can make them. Campaigns run in the US and Canada.
 
 This repository is the Adwave plugin for Claude, Claude Code, ChatGPT and Codex,
 Cursor, Grok, VS Code and GitHub Copilot, Gemini, Kiro, OpenClaw and Hermes. It
@@ -15,8 +15,9 @@ and how to use it.
 | --- | --- |
 | MCP server | `https://waverunner.adwave.com/api/mcp` (Streamable HTTP) |
 | Sign-in | OAuth 2.1 with PKCE. No key to paste. New accounts can sign up in the same window |
+| Scopes | `mcp:read` (look, preview and quote) and `mcp:write` (every tool, launches and spending included) |
 | Header-only clients | `Authorization: Bearer <API key>` from Adwave, account menu, API & agents |
-| Agent signup without a browser | `https://waverunner.adwave.com/api/mcp/signup` (`signup_start`, `signup_poll`) |
+| Sign-up for agents with no browser | `https://waverunner.adwave.com/api/mcp/signup` (`signup_start`, `signup_poll`). New accounts only: existing customers connect by signing in |
 | Docs | https://waverunner.adwave.com/docs/mcp |
 
 ## Install
@@ -32,9 +33,9 @@ and how to use it.
 /plugin install adwave@adwave
 ```
 
-Or just the server: `claude mcp add --transport http adwave https://waverunner.adwave.com/api/mcp`
+Or just the server: `claude mcp add --scope user --transport http adwave https://waverunner.adwave.com/api/mcp`
 
-**ChatGPT.** Settings, Apps (or Plugins), Add custom MCP server, URL
+**ChatGPT.** Plugins, Add custom MCP server, URL
 `https://waverunner.adwave.com/api/mcp`, authentication OAuth. ChatGPT lets
 custom servers launch and change campaigns on Business and Enterprise workspaces.
 On other plans it may only read your account.
@@ -51,6 +52,10 @@ On other plans it may only read your account.
 **Grok.** grok.com, Connectors, New connector, Custom, URL
 `https://waverunner.adwave.com/api/mcp`. Grok CLI:
 `grok mcp add --transport http adwave https://waverunner.adwave.com/api/mcp`
+
+**Perplexity.** Customize, Connectors, Add custom, Add MCP connector, URL
+`https://waverunner.adwave.com/api/mcp`, OAuth. An organization admin may need to
+allow custom connectors first.
 
 **Gemini CLI.** `gemini extensions install https://github.com/AdwaveInc/adwave-agent-plugin`
 
@@ -78,7 +83,7 @@ then `openclaw mcp login adwave`.
 
 ## What you can ask
 
-- "Advertise my bakery from its website with $40 a day around Austin."
+- "Advertise my bakery on Google and Facebook around Austin for $40 a day."
 - "How did my Adwave campaigns do last week? Which channel had the best cost per lead?"
 - "Move $20 a day from the brand campaign to the spring sale."
 - "Pause everything until Monday."
