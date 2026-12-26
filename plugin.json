@@ -1,8 +1,8 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "adwave",
-  "version": "1.1.0",
-  "description": "Make ads from a website and run them on streaming TV, Meta, Google Search, YouTube and Reddit from one prepaid daily budget. Launch, manage and report on campaigns from your AI assistant.",
+  "version": "1.1.1",
+  "description": "Advertise on Google, Facebook, Instagram, YouTube, Reddit, streaming TV and more from one place and one prepaid daily budget. Launch, manage and report on campaigns from your AI assistant.",
   "author": {
     "name": "Adwave",
     "email": "support@adwave.com",
@@ -29,7 +29,7 @@
       "interface": {
         "displayName": "Adwave",
         "shortDescription": "Run ads across channels",
-        "longDescription": "Adwave turns a business website into a running ad campaign. It builds the business profile and buyer profiles, makes the ads, and buys media on streaming TV, Meta (Facebook and Instagram), Google Search, YouTube, Reddit and the open web from one prepaid daily budget, then reports spend, visits, conversions and return on ad spend. Use it to launch a campaign, change budgets and channels, pause or resume ads, check results, and install conversion tracking. Campaigns run in the US and Canada. Sign in with your Adwave account; every call that spends from your wallet asks you first.",
+        "longDescription": "Adwave runs paid advertising for a business on Google Search, Facebook, Instagram, YouTube, Reddit, streaming TV and the open web, from one place and one prepaid daily budget. It plans the campaign, buys the media, moves money toward what works, and reports spend, visits, conversions and return on ad spend by channel. Use it to launch a campaign, change budgets and channels, pause or resume ads, check results, and install conversion tracking. If the business has no ads yet, Adwave can make them from its website. Campaigns run in the US and Canada. Sign in with your Adwave account. The plugin tells your assistant to say the amount and get your yes before it spends from your wallet.",
         "developerName": "Adwave Digital Inc",
         "category": "Business & Operations",
         "capabilities": [
@@ -41,7 +41,7 @@
         "privacyPolicyURL": "https://waverunner.adwave.com/privacy",
         "termsOfServiceURL": "https://waverunner.adwave.com/terms",
         "defaultPrompt": [
-          "Advertise my business from its website",
+          "Advertise my business on Google, Facebook and streaming TV",
           "How are my Adwave campaigns doing this week?",
           "Pause my campaigns that cost more than $40 per lead"
         ],

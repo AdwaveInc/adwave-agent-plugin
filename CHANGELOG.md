@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.1.1 (2026-12-26)
+
+- Descriptions lead with what Adwave does: advertise on many channels from one budget.
+- The Cursor manifest asks for the `mcp:read` and `mcp:write` scopes by name.
+- README: scopes, Perplexity steps, current ChatGPT and Claude Code steps, and a note
+  that sign-up without a browser is for new accounts only.
+
 ## 1.1.0 (2026-10-27)
 
 - One plugin for every agent: Agent Plugins 1.0 manifest (ChatGPT and Codex, Cursor,

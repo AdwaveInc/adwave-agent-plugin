@@ -5,7 +5,8 @@
       "auth": {
         "CLIENT_ID": "cursor-mcp",
         "scopes": [
-          "mcp"
+          "mcp:read",
+          "mcp:write"
         ]
       }
     }
